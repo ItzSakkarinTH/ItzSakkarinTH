@@ -3,12 +3,6 @@
 ## 💻 I'm interested in Web and App Development!
 
 
-## Connect with me
-
-<a href="https://www.youtube.com/@ItzHarukiXyz"><img src="https://raw.githubusercontent.com/syvixor/skills-icons/main/icons/youtube.svg" width="48" height="48" alt="YouTube" /></a>
-<a href="https://www.instagram.com/y.s2kkxrin_/"><img src="https://skillicons.dev/icons?i=instagram" width="48" height="48" alt="Instagram" /></a>
-
-
 ## Languages and Tools
 
 ### Frontend Development
